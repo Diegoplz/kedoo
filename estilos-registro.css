@@ -1,0 +1,143 @@
+:root {
+  --fondo-oscuro: #121214;
+  --campo-oscuro: #323236;
+  --borde-campo: #3f3f46;
+}
+
+.fondo-kedoo-oscuro {
+  background-color: var(--fondo-oscuro);
+}
+
+.panel-kedoo {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0 1.25rem 1.25rem 0;
+  background-image: url("img/fondo-registro.jpg");
+  background-size: 120% auto;
+  background-position: 0% center;
+  background-repeat: no-repeat;
+  transition:
+    border-radius 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    background-position 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modo-login .panel-kedoo {
+  border-radius: 1.25rem 0 0 1.25rem;
+  background-position: 100% center;
+}
+
+.texto-claro-suave {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.paso-item {
+  background-color: rgba(45, 45, 50, 0.72);
+  color: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.92rem;
+}
+
+.paso-activo {
+  background-color: #e4e4e7;
+  color: #121214;
+}
+
+.paso-numero {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background-color: rgba(255, 255, 255, 0.16);
+  flex-shrink: 0;
+}
+
+.paso-activo .paso-numero {
+  background-color: #121214;
+  color: #ffffff;
+}
+
+.campo-kedoo {
+  background-color: var(--campo-oscuro);
+  border: 1px solid var(--borde-campo);
+  color: #ffffff;
+  border-radius: 0.45rem;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.9rem;
+}
+
+.campo-kedoo:focus {
+  background-color: var(--campo-oscuro);
+  border-color: #a855f7;
+  color: #ffffff;
+  box-shadow: 0 0 0 0.2rem rgba(168, 85, 247, 0.25);
+}
+
+.campo-kedoo::placeholder {
+  color: #8c8c96;
+}
+
+.boton-kedoo {
+  background: linear-gradient(90deg, #4c1d95 0%, #581c87 50%, #3b0764 100%);
+  color: #ffffff;
+  border: none;
+  padding-top: 0.7rem;
+  padding-bottom: 0.7rem;
+  transition: filter 0.2s ease;
+}
+
+.boton-kedoo:hover {
+  filter: brightness(1.18);
+  color: #ffffff;
+}
+
+.separador-kedoo hr {
+  border-color: rgba(255, 255, 255, 0.14);
+  opacity: 1;
+}
+
+/* Desplazamiento horizontal real en escritorio */
+@media (min-width: 992px) {
+  .bloque-deslizante {
+    transition: transform 0.68s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+  }
+
+  .modo-registro .bloque-panel {
+    transform: translateX(0);
+  }
+
+  .modo-registro .bloque-formulario {
+    transform: translateX(0);
+  }
+
+  .modo-login .bloque-panel {
+    transform: translateX(100%);
+  }
+
+  .modo-login .bloque-formulario {
+    transform: translateX(-100%);
+  }
+}
+
+.contenido-fade {
+  opacity: 1;
+  transition: opacity 0.25s ease;
+}
+
+.contenido-fade.oculto {
+  display: none;
+  opacity: 0;
+}
+
+@media (max-width: 991.98px) {
+  .panel-kedoo,
+  .modo-login .panel-kedoo {
+    border-radius: 0 0 1.25rem 1.25rem;
+    background-size: cover;
+    background-position: center;
+  }
+}
