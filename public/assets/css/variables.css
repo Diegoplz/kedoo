@@ -1,0 +1,13 @@
+:root{
+
+    --color-background:#111212;
+    --color-primary:#4D0F6A;
+    --color-white:#FFFFFF;
+
+    --font-family:'Poppins', sans-serif;
+
+    --container:1200px;
+
+    --radius:12px;
+
+}

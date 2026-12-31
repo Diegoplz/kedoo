@@ -1,17 +1,13 @@
-<!DOCTYPE html>
-<html lang="es">
+<?php
 
-<head>
-    <meta charset="UTF-8">
-    <title><?= $titulo ?></title>
-</head>
+require __DIR__ . '/hero.php';
 
-<body>
+require __DIR__ . '/categories.php';
 
-    <h1><?= $titulo ?></h1>
+require __DIR__ . '/featured-events.php';
 
-    <p>🎉 El MVC de Kedoo funciona correctamente.</p>
+require __DIR__ . '/experience.php';
 
-</body>
+require __DIR__ . '/how-it-works.php';
 
-</html>
+require __DIR__ . '/cta.php';

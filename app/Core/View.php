@@ -10,12 +10,12 @@ class View
     {
         extract($data);
 
-        $file = __DIR__ . '/../Views/' . $view . '.php';
+        $content = __DIR__ . '/../Views/' . $view . '.php';
 
-        if (!file_exists($file)) {
+        if (!file_exists($content)) {
             die("La vista {$view} no existe.");
         }
 
-        require $file;
+        require __DIR__ . '/../Views/layouts/app.php';
     }
 }

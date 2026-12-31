@@ -1,0 +1,59 @@
+.header{
+    position: relative;
+    width:100%;
+    padding:25px 0;
+    background:#111212;
+}
+
+.header-content{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:25px;
+}
+
+.logo img{
+    width:150px;
+}
+
+.header-search{
+    flex:1;
+    display:flex;
+    gap:15px;
+}
+
+.header-search input,
+.header-search select{
+    flex:1;
+    height:46px;
+    border:none;
+    border-radius:999px;
+    padding:0 20px;
+    background:rgba(255,255,255,.9);
+    font-size:14px;
+}
+
+.header-buttons{
+    display:flex;
+    gap:12px;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    height:46px;
+    padding:0 24px;
+    border-radius:999px;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:#4D0F6A;
+    color:#fff;
+}
+
+.btn-secondary{
+    border:1px solid #fff;
+    color:#fff;
+}
