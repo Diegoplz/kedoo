@@ -1,9 +1,7 @@
 <?php
 
-/** @var \App\Core\App $router */
+use App\Controllers\HomeController;
 
-$router->get('/', 'HomeController@index');
+/** @var \App\Core\Router $router */
 
-$router->get('/login', 'AuthController@login');
-
-$router->get('/registro', 'AuthController@registro');
+$router->get('/', [HomeController::class, 'index']);
