@@ -1,0 +1,20 @@
+{
+    "name": "kedoo/kedoo",
+    "description": "Plataforma web para crear y descubrir actividades",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Diego"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=8.2"
+    }
+}
